@@ -1,4 +1,10 @@
 papers:
+  - title: "When Does Multimodality Lead to Better Time Series Forecasting?"
+    authors: "<b>Xiyuan Zhang</b>, Boran Han, Haoyang Fang, Abdul Fatir Ansari, Shuai Zhang, Danielle C Maddix, Cuixiong Hu, Andrew Gordon Wilson, Michael W Mahoney, Hao Wang, Yan Liu, Huzefa Rangwala, George Karypis, Bernie Wang"
+    venue: "TMLR 2026"
+    image: "/assets/publications/mmts.png"
+    paper_pdf: "https://arxiv.org/pdf/2506.21611"
+
   - title: "Understanding Transformers for Time Series: Rank Structure, Flow-of-ranks, and Compressibility"
     authors: "Annan Yu, Danielle C Maddix, Boran Han, <b>Xiyuan Zhang</b>, Abdul Fatir Ansari, Oleksandr Shchur, Christos Faloutsos, Andrew Gordon Wilson, Michael W Mahoney, Yuyang Wang"
     venue: "ICLR 2026"
@@ -22,12 +28,6 @@ papers:
     venue: "MLSys 2026"
     image: "/assets/publications/hetrl.png"
     paper_pdf: "https://arxiv.org/pdf/2512.12476"
-
-  - title: "When Does Multimodality Lead to Better Time Series Forecasting?"
-    authors: "<b>Xiyuan Zhang</b>, Boran Han, Haoyang Fang, Abdul Fatir Ansari, Shuai Zhang, Danielle C Maddix, Cuixiong Hu, Andrew Gordon Wilson, Michael W Mahoney, Hao Wang, Yan Liu, Huzefa Rangwala, George Karypis, Bernie Wang"
-    venue: "TMLR 2026"
-    image: "/assets/publications/mmts.png"
-    paper_pdf: "https://arxiv.org/pdf/2506.21611"
 
   - title: "Chronos-2: From Univariate to Universal Forecasting"
     authors: "Abdul Fatir Ansari, Oleksandr Shchur, Jaris Küken, Andreas Auer, Boran Han, Pedro Mercado, Syama Sundar Rangapuram, Huibin Shen, Lorenzo Stella, <b>Xiyuan Zhang</b>, Mononito Goswami, Shubham Kapoor, Danielle C. Maddix, Pablo Guerron, Tony Hu, Junming Yin, Nick Erickson, Prateek Mutalik Desai, Hao Wang, Huzefa Rangwala, George Karypis, Yuyang Wang, Michael Bohlke-Schneider"
