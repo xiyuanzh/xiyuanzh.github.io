@@ -7,7 +7,7 @@ title: Home
   <h4>Bio</h4>
   
   <p>
-    I am a scientist at AWS AI. I earned my Ph.D. degree in CS at UC San Diego, where I am fortunate to be 
+    I am a senior scientist at AWS AI. I earned my Ph.D. degree in CS at UC San Diego, where I am fortunate to be 
     advised by Professor <a href="https://datascience.ucsd.edu/people/rajesh-gupta/">Rajesh Gupta</a> and Professor <a href="https://shangjingbo1226.github.io">Jingbo Shang</a>. 
     I received my B.S. degree in CS with honors from Chu Kochen Honors College, Zhejiang University.  
   </p>  
@@ -32,6 +32,11 @@ title: Home
   <div class="tab-content">
     <div class="tab-pane active" id="papers-selected">
       {% assign selected_papers = site.data.publications.papers | where: "selected", "y" %}
+      {% assign eq_papers = selected_papers | where_exp: "p", "p.authors contains '*'" %}
+      {% assign corr_papers = selected_papers | where_exp: "p", "p.authors contains '&dagger;'" %}
+      {% if eq_papers.size > 0 or corr_papers.size > 0 %}
+      <p>{% if eq_papers.size > 0 %}* Equal contribution{% endif %}{% if eq_papers.size > 0 and corr_papers.size > 0 %} &nbsp;&nbsp; {% endif %}{% if corr_papers.size > 0 %}<sup>&dagger;</sup> Corresponding author{% endif %}</p>
+      {% endif %}
       {% for paper in selected_papers %}
       <div class="paper">
           <div class="row">
@@ -89,6 +94,11 @@ title: Home
     </div>
 
     <div class="tab-pane" id="papers-all">
+      {% assign eq_papers = site.data.publications.papers | where_exp: "p", "p.authors contains '*'" %}
+      {% assign corr_papers = site.data.publications.papers | where_exp: "p", "p.authors contains '&dagger;'" %}
+      {% if eq_papers.size > 0 or corr_papers.size > 0 %}
+      <p>{% if eq_papers.size > 0 %}* Equal contribution{% endif %}{% if eq_papers.size > 0 and corr_papers.size > 0 %} &nbsp;&nbsp; {% endif %}{% if corr_papers.size > 0 %}<sup>&dagger;</sup> Corresponding author{% endif %}</p>
+      {% endif %}
       {% for paper in site.data.publications.papers %}
         <div class="paper">
           <div class="row">
@@ -222,7 +232,7 @@ title: Home
   </p>
 
   <p>
-    <b>Area Chair</b>: KDD 2026 Datasets and Benchmarks Track, KDD 2027 Datasets and Benchmarks Track<br/>
+    <b>Area Chair</b>: KDD 2026 Datasets and Benchmarks Track, KDD 2027 Datasets and Benchmarks Track, ICLR 2027<br/>
     <b>Conference Reviewer</b>:  ICML'23'24'25, NeurIPS'23'24 (<span style='color:#b40c54;'>Top Reviewer</span>)'25, ICLR'24'25'26, AAAI'23'24'25, WWW'24, ICASSP'24 <br/>
     <b>Journal Reviewer</b>: International Journal of Forecasting (IJF), ACM Transactions on Intelligent Systems and Technology (TIST), IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) <br/>
     <b>Workshop Reviewer</b>: NeurIPS'24 TSALM Workshop, CPS-IoT'25 FMSys Workshop, KDD'25 SKnow-LLM Workshop

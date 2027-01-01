@@ -1,9 +1,35 @@
 papers:
+  - title: "PathFM: Fast Generative Forecasting of Multivariate Trajectories"
+    authors: "Jiachen Yao, <b>Xiyuan Zhang</b><sup>&dagger;</sup>, Annan Yu, Boran Han, Abdul Fatir Ansari, Shuai Zhang, Michael Bohlke-Schneider, Bernie Wang"
+    venue: "ICLR 2027"
+    image: "/assets/publications/pathfm.png"
+    paper_pdf: "https://arxiv.org/pdf/2610.22358"
+    code: "https://github.com/autogluon/PathFM"
+    ckpt: "https://huggingface.co/autogluon/pathfm-125m"
+    selected: y
+
+  - title: "TCSAlgBench: Benchmarking Automated Proving for Research-Level Theoretical Computer Science"
+    authors: "Chutong Yang, <b>Xiyuan Zhang</b><sup>&dagger;</sup>, Yu Huang, Boran Han, Soonho Kong, Shuai Zhang, Vihang Prakash Patil, Zhen Han, Michael Bohlke-Schneider, Bernie Wang"
+    venue: "ICLR 2027"
+    image: "/assets/publications/tcsalgbench.png"
+    paper_pdf: "https://arxiv.org/pdf/2609.35606"
+    selected: y
+
+  - title: "Mitra-v2 Technical Report"
+    authors: "Yefan Tao*, <b>Xiyuan Zhang</b>*, Xinyi Liu*, Boran Han*, Danielle Maddix, Haoyang Fang, Zhen Han, Jiading Gai, Xuanqing Liu, Michael Bohlke-Schneider, Yuyang (Bernie) Wang, Gerald Friedland, Kevan Mah, Chris Lee, Chris Kong"
+    venue: "Technical Report"
+    image: "/assets/publications/mitra-v2.png"
+    paper_pdf: "https://arxiv.org/pdf/2609.04540"
+    code: "https://huggingface.co/autogluon/mitra-finetune"
+    ckpt: "https://huggingface.co/autogluon/mitra-regressor-2"
+    selected: y
+
   - title: "When Does Multimodality Lead to Better Time Series Forecasting?"
-    authors: "<b>Xiyuan Zhang</b>, Boran Han, Haoyang Fang, Abdul Fatir Ansari, Shuai Zhang, Danielle C Maddix, Cuixiong Hu, Andrew Gordon Wilson, Michael W Mahoney, Hao Wang, Yan Liu, Huzefa Rangwala, George Karypis, Bernie Wang"
+    authors: "<b>Xiyuan Zhang</b>*, Boran Han*, Haoyang Fang, Abdul Fatir Ansari, Shuai Zhang, Danielle C Maddix, Cuixiong Hu, Andrew Gordon Wilson, Michael W Mahoney, Hao Wang, Yan Liu, Huzefa Rangwala, George Karypis, Bernie Wang"
     venue: "TMLR 2026"
     image: "/assets/publications/mmts.png"
     paper_pdf: "https://arxiv.org/pdf/2506.21611"
+    selected: y
 
   - title: "Understanding Transformers for Time Series: Rank Structure, Flow-of-ranks, and Compressibility"
     authors: "Annan Yu, Danielle C Maddix, Boran Han, <b>Xiyuan Zhang</b>, Abdul Fatir Ansari, Oleksandr Shchur, Christos Faloutsos, Andrew Gordon Wilson, Michael W Mahoney, Yuyang Wang"
