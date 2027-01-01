@@ -65,6 +65,10 @@ title: Home
                       <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
                     {% endif %}
       
+                    {% if paper.data %}
+                      <a class="button" href="{{ paper.data }}" target="_blank">Data</a>
+                    {% endif %}
+      
                     {% if paper.poster %}
                       <a class="button" href="{{ paper.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
                     {% endif %}
@@ -125,6 +129,10 @@ title: Home
       
                     {% if paper.code %}
                       <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
+                    {% endif %}
+      
+                    {% if paper.data %}
+                      <a class="button" href="{{ paper.data }}" target="_blank">Data</a>
                     {% endif %}
       
                     {% if paper.poster %}
